@@ -1,0 +1,25 @@
+Feature,Scenario_A,Scenario_B
+Marital status,True,True
+Application mode,True,True
+Application order,True,True
+Course,True,True
+Daytime/evening attendance,True,True
+Previous qualification,True,True
+Previous qualification (grade),True,True
+Nacionality,True,True
+Mother's qualification,True,True
+Father's qualification,True,True
+Mother's occupation,True,True
+Father's occupation,True,True
+Admission grade,True,True
+Displaced,True,True
+Educational special needs,True,True
+Gender,True,True
+Age at enrollment,True,True
+International,True,True
+Curricular units 1st sem (credited),False,True
+Curricular units 1st sem (enrolled),False,True
+Curricular units 1st sem (evaluations),False,True
+Curricular units 1st sem (approved),False,True
+Curricular units 1st sem (grade),False,True
+Curricular units 1st sem (without evaluations),False,True

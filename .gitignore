@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+/data/data.csv
+/results/predictions_*.csv
+/results/data_split.csv
+~$*
+
+/report/*.docx

@@ -1,0 +1,3 @@
+Model,Scenario,Features,CV_Macro_F1,CV_Std,Best_Parameters
+Logistic Regression,A,18,0.51540811620822,0.016525236083494682,"{""model__C"": 1.0, ""model__class_weight"": ""balanced""}"
+Logistic Regression,B,24,0.6410297572312229,0.020212820536684342,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}"
